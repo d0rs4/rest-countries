@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 import CountryDetails from "./components/CountryDetails";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
@@ -6,6 +6,9 @@ import Countries from "./components/Countries";
 import { ThemeContextProvider } from "./contexts/ThemeContext";
 
 function App() {
+  useEffect(() => {
+    document.body.classList.add("light-mode");
+  }, []);
   return (
     <>
       <ThemeContextProvider>

@@ -2,7 +2,7 @@ import React, { createContext, useState } from "react";
 export const ThemeContext = createContext();
 export const ThemeContextProvider = ({ children }) => {
   const [isDarkMode, setIsDarkMode] = useState(false);
-  document.body.classList.add("light-mode");
+
   const changeTheme = () => {
     setIsDarkMode(!isDarkMode);
     if (isDarkMode) {
