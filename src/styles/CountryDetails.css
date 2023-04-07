@@ -1,0 +1,35 @@
+
+
+.detail{
+    width: 80%;
+    margin: 0 auto;
+}
+.detail-wrapper{
+    display: flex;
+    justify-content: space-between;
+
+}
+.detail-wrapper img{
+    width: 500px;
+}
+.detail-wrapper .detail-info{
+  display: flex;
+  gap: 80px;
+}
+.detail-wrapper .detail-text{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+
+@media (max-width: 768px) {
+    .detail-wrapper{
+        flex-direction: column;
+    }
+    .detail-wrapper .detail-info{
+        flex-direction: column;
+        gap: 0;
+    }
+}
+

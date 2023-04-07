@@ -1,0 +1,52 @@
+.p-10{
+    padding: 0 10%;
+}
+.filters{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.cards{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    justify-items: center;
+    gap: 30px;
+}
+.card{
+    border-radius: 5px;
+}
+.input-wrapper{
+    width: 100%;
+}
+.input-wrapper input{
+    width: 30%;
+}
+.light-mode .card{
+    background-color: var(--color-white);
+}
+.dark-mode .card{
+    background-color: var(--color-dark-blue);
+}
+
+@media (max-width: 1024px) {
+    .cards{
+        grid-template-columns: auto auto auto ;
+    }
+}
+
+@media (max-width: 768px) {
+    .cards{
+        grid-template-columns:auto auto ;
+    }
+}
+
+@media (max-width: 480px) {
+    .cards{
+        grid-template-columns: auto ;
+    }
+}
+
+
+
+
+  

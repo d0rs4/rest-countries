@@ -1,0 +1,19 @@
+.card-wrapper img{    
+    border-radius: 5px 5px 0 0;
+    width: 250px;
+    height: 150px;
+    object-fit: cover;
+}
+.card-wrapper{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.card{
+    background-color: var(--color-white);
+    border-radius: 5px;
+    display: flex;
+}
+.text{
+    padding: 20px;
+}

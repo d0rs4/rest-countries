@@ -1,24 +1,23 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import CountryDetails from "./components/CountryDetails";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import Navbar from "./components/Navbar";
+import Countries from "./components/Countries";
+import { ThemeContextProvider } from "./contexts/ThemeContext";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <ThemeContextProvider>
+        <Navbar />
+        <Router>
+          <Routes>
+            <Route exact path="/" element={<Countries />} />
+            <Route path="/countries/:name" element={<CountryDetails />} />
+          </Routes>
+        </Router>
+      </ThemeContextProvider>
+    </>
   );
 }
 
